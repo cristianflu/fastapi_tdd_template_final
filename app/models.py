@@ -1,0 +1,1 @@
+# Modelo vazio para MongoDB (pode expandir conforme necessidade)
